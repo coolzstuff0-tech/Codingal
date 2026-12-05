@@ -1,1 +1,5 @@
-print("Faiq Ameer")
+print("I am Faiq Ameer")
+print(98.5*5)
+print("Faiq Ameer",10)
+print("name:Faiq Ameer")
+print("age:",10)
